@@ -1,1 +1,0 @@
-# ABUBAKAR-MD-BOT-
